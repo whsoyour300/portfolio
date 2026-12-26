@@ -16,7 +16,9 @@
           <div class="wk">${c.week}주</div>
           <h3>${esc(c.title)}</h3>
           <p class="line">${esc(c.line)}</p>
+          ${c.problem ? `<div class="why"><b>업무 문제</b>${esc(c.problem)}</div>` : ""}
           <div class="judge"><b>내가 내린 판단</b>${esc(c.judgment)}</div>
+          <div class="check"><b>확인한 것</b>${esc(c.checked || "확인 안 함")}</div>
           <div class="ai">${(c.ai || []).map(a => `<span>${esc(a)}</span>`).join("")}</div>
           ${c.url ? `<a class="go" href="${esc(c.url)}" target="_blank" rel="noopener">써 보기 →</a>`
                   : `<span class="go off">링크를 넣으십시오</span>`}
