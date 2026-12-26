@@ -104,6 +104,19 @@
       ],
       "url": "https://semiconductor-quality-dashboard.vercel.app/",
       "img": "img/w8.png"
+    },
+    {
+      "week": 9,
+      "title": "SPC Interlock 분석",
+      "line": "반도체 PHOTO 공정의 CD · OVERLAY · DEFECT 최초 계측 30,890건(합성 데이터 120일 · 설비 10대)에서 Interlock을 찾아 보고서 · KPI 월 목표 · 긴급 이상 · Rework Rate · YIELD/EDS · 작업 일정 · 개선 과제까지 한 화면에서 이어 보고, 임원 보고용 PPTX와 PDF로 저장합니다.",
+      "judgment": "이상률은 최초 계측만으로 세고, 확인 재계측과 재작업 뒤 계측은 뺐다. 섞으면 같은 불량이 두 번 세어지기 때문이다. 30건 미만인 그룹은 순위를 매기지 않고 «표본 부족»으로 둔다. 설비 작업과 시기가 겹쳐도 원인으로 확정하지 않고 «원인 후보»와 확인할 일을 함께 적는다. 월 목표는 2025년 실적이 없어 2026년 9~11월 이상률을 기준으로 연말까지 3% 줄이는 값으로 정했고, 지금 넘었는지와 월말에 넘을지를 나눠 신호등으로 보여 준다. 메일 발송은 사람만 누를 수 있게 했다. 한계: 데이터가 합성이라 실제 설비의 원인을 말해 주지 않는다. 2025년 실적이 있으면 목표를 다시 잡아야 하고, DB에 자유롭게 묻는 AI 질문은 내 PC에서만 열리며 공개 주소에서는 정해진 명령만 된다.",
+      "ai": [
+        "Claude Code",
+        "SQLite",
+        "Playwright"
+      ],
+      "url": "https://photo-spc-dashboard.vercel.app/",
+      "img": "img/w9.png"
     }
   ],
   "proposal": null

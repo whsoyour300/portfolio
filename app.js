@@ -8,7 +8,7 @@
     $("#owner").textContent = P.owner;
     $("#headline").textContent = P.headline;
     $("#intro").textContent = P.intro;
-    const slots = Array.from({ length: 8 }, (_, i) => P.cards.find(c => c.week === i + 1));
+    const slots = Array.from({ length: 9 }, (_, i) => P.cards.find(c => c.week === i + 1));
     $("#cards").innerHTML = slots.map((c, i) => c ? `
       <article class="card">
         ${c.img ? `<img src="${esc(c.img)}" alt="${esc(c.title)} 화면" loading="lazy">` : `<div class="noimg">${i + 1}주</div>`}
